@@ -1,0 +1,16 @@
+# IAR build output
+EWARM/*/
+Debug/
+Release/
+BrowseInfo/
+Obj/
+List/
+Exe/
+settings/
+*.dep
+.ninja_*
+.*_build_cache
+Backup*of*
+*.tmp.c
+BuildLog.log
+*.bak
